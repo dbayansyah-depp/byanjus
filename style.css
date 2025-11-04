@@ -1,0 +1,193 @@
+/* === Gaya Dasar Halaman === */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #F25912;
+    color: #333;
+}
+
+header {
+    background-color: #59AC77;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    font-size: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.cart-icon {
+    cursor: pointer;
+    font-size: 1.4rem;
+}
+
+/* === Produk === */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 10px 0 5px;
+}
+
+button {
+    background-color: #ff7f50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #ff9966;
+}
+
+/* === Keranjang & Pembayaran === */
+.cart-section, .payment-section {
+    margin-top: 40px;
+    background-color: rgb(30, 160, 219);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none;
+}
+
+/* === Pilihan Pembayaran === */
+#payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    width: fit-content;
+    padding: 10px 15px;
+    border: 2px solid #06e463;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color:#0be754;
+}
+
+.payment-option:hover {
+    background-color: #658C58;
+    border-color: #007bff66;
+}
+
+.payment-option.active {
+    border-color: #007bff;
+    background-color: #24f309;
+    font-weight: 600;
+}
+
+/* === Detail Pembayaran Muncul Setelah Diklik === */
+.payment-detail {
+    border: 2px solid #007bff33;
+    background-color: #FCB53B;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0 20px 10px;
+    animation: slideDown 0.3s ease;
+}
+
+.payment-detail h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.payment-detail p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+/* Animasi Muncul */
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* === Tombol Konfirmasi === */
+#confirm-payment {
+    display: block;
+    margin-top: 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+#confirm-payment:hover {
+    background-color: #218838;
+}
+
+/* === Pesan Berhasil === */
+.success-msg {
+    margin-top: 12px;
+    font-size: 16px;
+    color: #2c7a2c;
+    font-weight: bold;
+}
+
+/* === Footer === */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #59AC77;
+    color: black;
+    font-weight: 500;
+    border-top: 1px solid #ccc;
+}
